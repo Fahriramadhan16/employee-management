@@ -1,0 +1,15 @@
+services:
+  sdm:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      EMP_ADMIN_PASSWORD: ${EMP_ADMIN_PASSWORD:?Isi EMP_ADMIN_PASSWORD di lingkungan server}
+      EMP_READER_PASSWORD: ${EMP_READER_PASSWORD:-}
+      EMP_COMPANY: ${EMP_COMPANY:-Employee Management}
+      EMP_DB_PATH: /data/employee_management.db
+    volumes:
+      - sdm_data:/data
+volumes:
+  sdm_data:

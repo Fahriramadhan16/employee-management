@@ -1,0 +1,11 @@
+3.12.16 Linux x86_64 · median · seed 2026 · 10.000 baris
+Validasi rencana impor                       142.8508 ms  n=3
+Tulis impor SQLite termasuk audit            122.3206 ms  n=1
+Baca SQLite dan perkaya data                 169.8375 ms  n=3
+find_quality_issues                           85.2013 ms  n=5
+Temuan: 5  · Nama identik: 0
+build_insights tanpa cache                   185.1199 ms  n=5
+Ringkasan dashboard tanpa cache              217.5278 ms  n=5
+Ringkasan dari cache sesi                      0.0005 ms  n=100
+Pencarian direktori 'Budi'                    16.0573 ms  n=10
+Nama mirip di form (di luar jeda)              1.0526 ms  n=10
